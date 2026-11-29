@@ -59,9 +59,10 @@ Die Meldungen der Producer (PaTiAggro, PaTiAuras, PaTiHeal) werden in deren eige
 - [x] PT-ALERTS-015 Größe (Scale) wirkt
   - ✅ VERIFIED 2026-11-21
   - Owner: auf der Testseite mit „Geht“ bestätigt.
-- [x] PT-ALERTS-016 Collapse/Expand über •••, Zustand bleibt nach `/reload`
+- ~~PT-ALERTS-016 Collapse/Expand über •••, Zustand bleibt nach `/reload`~~
   - ✅ VERIFIED 2026-11-21
   - Owner: auf der Testseite mit „Geht“ bestätigt.
+  - RETIRED 2026-11-29 – Owner: Einklappen/Ausklappen nicht mehr im •••-Menü, nur über den Pfeil oben rechts (seit 2026-11-25); geprüft durch PT-SUITE-170
 - [x] PT-ALERTS-017 Einstellungen öffnen (`/pal settings` und •••) und speichern
   - ✅ VERIFIED 2026-11-21
   - Owner: auf der Testseite mit „Geht“ bestätigt.
