@@ -177,3 +177,5 @@ Die Meldungen der Producer (PaTiAggro, PaTiAuras, PaTiHeal) werden in deren eige
   ihrem Platz, das Fenster wächst und schrumpft nur nach unten; `/pal test` ein- und ausschalten ebenso
 - [ ] PT-ALERTS-100 Fenster verschieben, `/reload`: es steht wieder genau dort; beim ersten Einloggen nach dem Update
   springt es nicht weg; kein Lua-Fehler
+- [ ] PT-ALERTS-101 Einstellungen → Verhalten (Owner 2026-11-29: Hinweis abgeschnitten): unter „Automatisch ausblenden,
+  wenn leer“ steht ganz lesbar „Wirkt nur, wenn „Fenster sperren“ an ist (nicht im Testmodus).“; auch auf Englisch
