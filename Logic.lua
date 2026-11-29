@@ -16,7 +16,7 @@ Logic.DEFAULTS = {
     collapsed = false,
     scale = 1,
     language = "auto",
-    autoHide = false, -- opt-in (owner 2026-11-15): hide the window while empty, only when locked, never in test mode
+    autoHide = false, -- opt-in (owner 2026-11-15): hide the window while empty, locked or not (owner 2026-11-29), never in test mode
     pulseNew = true, -- a short highlight when an alert appears or gets more severe
 }
 
@@ -59,9 +59,9 @@ function Logic.SetFilter(filters, key, shown)
 end
 
 -- Pure: should the window be visible? Hidden by the player wins; otherwise auto-hide only when there is nothing to
--- show, the window is locked (an unlocked window stays so it can be placed) and test mode is off.
+-- show and test mode is off. Locked or not (owner 2026-11-29: the empty header stayed; to place it: test mode).
 function Logic.ShouldShow(db, count, testMode, hiddenByPlayer)
     if hiddenByPlayer then return false end
-    if db.autoHide and count == 0 and db.locked and not testMode then return false end
+    if db.autoHide and count == 0 and not testMode then return false end
     return true
 end
