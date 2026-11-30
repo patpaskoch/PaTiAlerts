@@ -74,7 +74,7 @@ describe("Logic.ShouldShow", function()
         assert.is_false(Logic.ShouldShow(db, 0, false, false))
         assert.is_true(Logic.ShouldShow(db, 1, false, false))
         assert.is_true(Logic.ShouldShow(db, 0, true, false)) -- test mode
-        assert.is_true(Logic.ShouldShow({ autoHide = true, locked = false }, 0, false, false)) -- unlocked: to place it
+        assert.is_false(Logic.ShouldShow({ autoHide = true, locked = false }, 0, false, false)) -- unlocked too (2026-11-29)
         assert.is_true(Logic.ShouldShow({ autoHide = false, locked = true }, 0, false, false))
         assert.is_false(Logic.ShouldShow(db, 3, false, true))
     end)
