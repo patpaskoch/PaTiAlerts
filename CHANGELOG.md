@@ -10,6 +10,8 @@ Format: `## [Unreleased]` / `## [x.y.z] - YYYY-MM-DD` with Added, Changed, Fixed
 - The window no longer jumps in combat (owner 2026-11-20, PaTiShared): it grew up and down from its centre as alerts
   came and went; now its top edge stays put and only the bottom moves.
 ### Added
+- Locking or unlocking the window (••• menu, slash command or settings) now answers with a chat line,
+  e.g. "Window locked." (PaTiShared, owner 2026-11-07).
 - Theme **Soft Fantasy** (PaTiShared, owner wish 2026-10-19): calm slate blue, grey and violet with a muted
   lavender accent — the fourth choice in the settings and in PaTiSuite.
 - Clickable rows (owner 2026-10-14): a PaTiAuras alert for a missing buff, weapon imbue, tracking or group buff can be
